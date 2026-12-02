@@ -3,6 +3,20 @@
 
 STARS is a multidisciplinary research project at Colorado State University focused on the collection and characterization of stratospheric aerosol particles, with an emphasis on identifying aerospace-derived metals and understanding their influence on stratospheric aerosols. As commercial spaceflight and satellite deployment continue to expand, spacecraft reentry introduces an emerging source of metal-containing particles into Earth's atmosphere. STARS investigates these materials through high-altitude aerosol sampling, laboratory experiments, and particle-resolved chemical and morphological analysis. 
 
+## Repositories
+
+**Hardware & Instrumentation**
+- [Payload](https://github.com/CSU-STARS/Payload) — Payload integration, mechanical layouts, and component configurations.
+- [TPS](https://github.com/CSU-STARS/TPS) — Thermophoretic Particle Sampler design, development, and characterization.
+- [STAC](https://github.com/CSU-STARS/STAC) — Size and Time-resolved Aerosol Collector development and documentation.
+
+**Flight Operations**
+- [Flight](https://github.com/CSU-STARS/Flight) — Balloon filling procedures, flight planning, launch preparation, and flight parameters.
+
+**Software & Analysis**
+- [Software](https://github.com/CSU-STARS/software) — Other misc. software outside of other categories. 
+- [Data Analysis](https://github.com/CSU-STARS/data-analysis) — Particle characterization, elemental analysis, and scientific data processing.
+
 ## Research & Development:
 - Hardware & Instrumentation STARS Hardware — Mechanical engineering, payload design, and hardware integration. 
 - Thermophoretic Particle Samplers (TPS) - Sampler development, testing, and characterization. Electronics - Electrical systems, instrumentation, and sensor integration. 
